@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Mastery Blueprint | Close More. Win Bigger. Scale Faster.</title>
+  <meta
+    name="description"
+    content="Sales Mastery Blueprint helps B2B sales pros, B2C closers, and business owners increase close rates, shorten sales cycles, and grow revenue through data-driven self-investment."
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0A1428',
+            charcoal: '#111827',
+            teal: '#14B8A6',
+            tealDark: '#0F766E',
+            offwhite: '#F8FAFC',
+            slateGlow: '#1E293B'
+          },
+          boxShadow: {
+            glow: '0 20px 50px rgba(20, 184, 166, 0.18)',
+            soft: '0 10px 30px rgba(2, 6, 23, 0.10)',
+            premium: '0 30px 80px rgba(2, 6, 23, 0.28)'
+          },
+          keyframes: {
+            floaty: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' }
+            },
+            shine: {
+              '0%': { transform: 'translateX(-150%) skewX(-18deg)' },
+              '100%': { transform: 'translateX(250%) skewX(-18deg)' }
+            },
+            pulseSoft: {
+              '0%, 100%': { opacity: '0.65', transform: 'scale(1)' },
+              '50%': { opacity: '1', transform: 'scale(1.05)' }
+            }
+          },
+          animation: {
+            floaty: 'floaty 6s ease-in-out infinite',
+            shine: 'shine 2.2s linear infinite',
+            pulseSoft: 'pulseSoft 2.8s ease-in-out infinite'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0A1428;
+      color: #e5eef8;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 42px 42px;
+    }
+
+    .hero-overlay {
+      background:
+        radial-gradient(circle at top left, rgba(20,184,166,0.18), transparent 32%),
+        radial-gradient(circle at top right, rgba(59,130,246,0.18), transparent 30%),
+        radial-gradient(circle at bottom center, rgba(255,255,255,0.05), transparent 26%);
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .section-fade {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .section-fade.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #ffffff 0%, #89f5e8 40%, #d2fff9 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .shine-btn {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .shine-btn::after {
+      content: '';
+      position: absolute;
+      inset: -40% auto -40% -30%;
+      width: 40%;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.35), transparent);
+      transform: skewX(-18deg);
+      animation: shine 2.6s linear infinite;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .logo-pill {
+      filter: grayscale(1);
+      opacity: 0.72;
+      transition: all 0.25s ease;
+    }
+
+    .logo-pill:hover {
+      filter: grayscale(0);
+      opacity: 1;
+      transform: translateY(-2px);
+    }
+
+    .chart-line {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .chart-line::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(20,184,166,0.18), rgba(59,130,246,0.12));
+      mask-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0.06));
+    }
+
+    .bar-fill {
+      width: 0;
+      transition: width 1.4s cubic-bezier(.22,1,.36,1);
+    }
+
+    .ring-badge {
+      box-shadow: 0 0 0 8px rgba(20,184,166,0.08);
+    }
+
+    .nav-blur {
+      background: rgba(10, 20, 40, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .testimonial-track {
+      transition: transform 0.55s ease;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-teal/30 selection:text-white">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 nav-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="#top" class="flex items-center gap-3">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-cyan-400 text-base font-black text-navy shadow-glow">SM</div>
+          <div>
+            <div class="text-sm font-semibold tracking-wide text-white">Sales Mastery Blueprint</div>
+            <div class="text-xs text-slate-300">Train harder. Close better. Grow faster.</div>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-8 md:flex">
+          <a href="#problem" class="text-sm text-slate-200 transition hover:text-white">Problem</a>
+          <a href="#solution" class="text-sm text-slate-200 transition hover:text-white">Solution</a>
+          <a href="#results" class="text-sm text-slate-200 transition hover:text-white">Results</a>
+          <a href="#offer" class="text-sm text-slate-200 transition hover:text-white">Offer</a>
+          <a href="#contact" class="rounded-full bg-teal px-5 py-3 text-sm font-bold text-navy shadow-glow transition hover:-translate-y-0.5 shine-btn">Get Immediate Access</a>
+        </nav>
+
+        <button id="menuBtn" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white md:hidden" aria-label="Toggle navigation" aria-expanded="false">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="hidden border-t border-white/10 pb-4 md:hidden">
+        <div class="flex flex-col gap-2 pt-4">
+          <a href="#problem" class="rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5">Problem</a>
+          <a href="#solution" class="rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5">Solution</a>
+          <a href="#results" class="rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5">Results</a>
+          <a href="#offer" class="rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5">Offer</a>
+          <a href="#contact" class="mt-2 rounded-xl bg-teal px-4 py-3 text-center font-bold text-navy">Enroll Now &amp; Start Closing More</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="relative overflow-hidden pt-28 sm:pt-32">
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="absolute inset-0 grid-bg opacity-25"></div>
+      <div class="relative mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-24">
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+          <div class="section-fade">
+            <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-teal/20 bg-teal/10 px-4 py-2 text-sm text-teal-100">
+              <span class="h-2.5 w-2.5 animate-pulseSoft rounded-full bg-teal"></span>
+              Data-driven training for B2B reps, B2C closers, and business owners
+            </div>
+
+            <h1 class="max-w-3xl text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+              The fastest way to grow your revenue is to become the person who
+              <span class="gradient-text"> closes more deals on purpose.</span>
+            </h1>
+
+            <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
+              Sales Mastery Blueprint helps ambitious professionals increase close rates, win bigger deals, shorten sales cycles, and create predictable revenue by investing in the one asset that compounds forever: <strong class="text-white">you</strong>.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+              <a href="#offer" class="shine-btn inline-flex items-center justify-center rounded-2xl bg-teal px-7 py-4 text-base font-black text-navy shadow-glow transition hover:-translate-y-1">Enroll Now &amp; Start Closing More</a>
+              <a href="#results" class="inline-flex items-center justify-center rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-white transition hover:bg-white/10">See The Data-Backed Results</a>
+            </div>
+
+            <div class="mt-8 grid gap-4 sm:grid-cols-3">
+              <div class="glass rounded-2xl p-4">
+                <div class="text-xl font-black text-white">+62%</div>
+                <p class="mt-1 text-sm text-slate-200">Average increase in B2B deal size</p>
+              </div>
+              <div class="glass rounded-2xl p-4">
+                <div class="text-xl font-black text-white">3x</div>
+                <p class="mt-1 text-sm text-slate-200">More B2C sales in 90 days</p>
+              </div>
+              <div class="glass rounded-2xl p-4">
+                <div class="text-xl font-black text-white">40%</div>
+                <p class="mt-1 text-sm text-slate-200">Shorter sales cycle after implementation</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-fade relative lg:pl-6">
+            <div class="absolute -left-10 top-10 hidden h-32 w-32 rounded-full bg-teal/20 blur-3xl lg:block"></div>
+            <div class="absolute -right-6 bottom-0 hidden h-40 w-40 rounded-full bg-blue-500/20 blur-3xl lg:block"></div>
+
+            <div class="glass relative overflow-hidden rounded-[2rem] p-4 shadow-premium">
+              <div class="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent"></div>
+              <div class="relative rounded-[1.5rem] border border-white/10 bg-slate-950/80 p-5">
+                <div class="flex items-center justify-between gap-4">
+                  <div>
+                    <p class="text-sm text-slate-400">Performance Dashboard</p>
+                    <h2 class="text-2xl font-black text-white">Revenue Acceleration Snapshot</h2>
+                  </div>
+                  <div class="rounded-xl bg-teal/10 px-3 py-2 text-sm font-bold text-teal-200">Verified outcomes</div>
+                </div>
+
+                <div class="mt-8 space-y-5">
+                  <div>
+                    <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                      <span>Close Rate Improvement</span>
+                      <span class="font-bold text-white">21% → 44%</span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/10">
+                      <div class="bar-fill h-3 rounded-full bg-gradient-to-r from-teal to-cyan-400" data-width="78%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                      <span>Pipeline Stability</span>
+                      <span class="font-bold text-white">+47%</span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/10">
+                      <div class="bar-fill h-3 rounded-full bg-gradient-to-r from-cyan-400 to-blue-400" data-width="71%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                      <span>Average Deal Size</span>
+                      <span class="font-bold text-white">+62%</span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/10">
+                      <div class="bar-fill h-3 rounded-full bg-gradient-to-r from-emerald-400 to-teal" data-width="84%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                      <span>Sales Cycle Reduction</span>
+                      <span class="font-bold text-white">-40%</span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/10">
+                      <div class="bar-fill h-3 rounded-full bg-gradient-to-r from-blue-400 to-teal" data-width="68%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="chart-line mt-8 rounded-[1.5rem] border border-white/10 bg-white/5 p-5">
+                  <div class="mb-4 flex items-center justify-between">
+                    <div>
+                      <p class="text-sm text-slate-400">6-Month Revenue Trend</p>
+                      <h3 class="text-lg font-bold text-white">Before vs. After Investment</h3>
+                    </div>
+                    <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-slate-200">Compounding Growth</span>
+                  </div>
+                  <div class="relative flex h-44 items-end gap-3">
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-white/10" style="height: 30%"></div>
+                      <span class="text-center text-xs text-slate-400">M1</span>
+                    </div>
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-white/10" style="height: 34%"></div>
+                      <span class="text-center text-xs text-slate-400">M2</span>
+                    </div>
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-white/10" style="height: 38%"></div>
+                      <span class="text-center text-xs text-slate-400">M3</span>
+                    </div>
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-gradient-to-t from-teal to-cyan-400" style="height: 52%"></div>
+                      <span class="text-center text-xs text-slate-300">M4</span>
+                    </div>
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-gradient-to-t from-teal to-cyan-400" style="height: 71%"></div>
+                      <span class="text-center text-xs text-slate-300">M5</span>
+                    </div>
+                    <div class="flex h-full flex-1 flex-col justify-end gap-2">
+                      <div class="rounded-t-xl bg-gradient-to-t from-teal to-cyan-400" style="height: 86%"></div>
+                      <span class="text-center text-xs text-slate-300">M6</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ring-badge animate-floaty absolute -bottom-6 left-4 hidden rounded-2xl border border-white/10 bg-slate-950/90 px-5 py-4 shadow-premium md:block">
+              <p class="text-sm text-slate-400">90-Day Momentum</p>
+              <p class="text-2xl font-black text-white">More confidence. More control. More revenue.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-white/10 bg-white/[0.03]">
+      <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <p class="text-center text-xs font-semibold uppercase tracking-[0.35em] text-slate-400">Trusted by sellers and teams from ambitious brands</p>
+        <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">NorthPeak</div>
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">Vertex</div>
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">Summit</div>
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">Catalyst</div>
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">NovaCore</div>
+          <div class="logo-pill rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center text-lg font-semibold text-slate-200">Elevare</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section-fade bg-offwhite text-charcoal">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">Problem</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            You are putting in the effort — but your results still feel too unpredictable.
+          </h2>
+          <p class="mt-6 text-lg leading-8 text-slate-700">
+            In B2B, deals drag on, stakeholders stall, and late-stage opportunities suddenly disappear. In B2C, price objections kill momentum, follow-up feels chaotic, and some weeks convert while others fall flat. As a business owner, revenue can feel tied to your energy, your calendar, and how many fires you are putting out instead of how strong your systems really are.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="rounded-[1.75rem] bg-white p-7 shadow-soft">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-tealDark">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18M6 12h12M9 17h6"/></svg>
+            </div>
+            <h3 class="text-xl font-black text-slate-900">B2B Sales Professionals</h3>
+            <p class="mt-4 leading-7 text-slate-700">Long sales cycles. Slow-moving buying committees. Inconsistent forecasting. Too many deals that should have closed but never did.</p>
+          </div>
+          <div class="rounded-[1.75rem] bg-white p-7 shadow-soft">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-tealDark">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-2.2 0-4 1.8-4 4m8 0a4 4 0 10-8 0m-4 8h16"/></svg>
+            </div>
+            <h3 class="text-xl font-black text-slate-900">B2C Sales Professionals</h3>
+            <p class="mt-4 leading-7 text-slate-700">Price pushback. Lead inconsistency. Emotional buyers. Too much time chasing instead of closing with clarity and confidence.</p>
+          </div>
+          <div class="rounded-[1.75rem] bg-white p-7 shadow-soft">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-tealDark">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19V5m0 14h16M8 15l3-3 2 2 5-6"/></svg>
+            </div>
+            <h3 class="text-xl font-black text-slate-900">Business Owners</h3>
+            <p class="mt-4 leading-7 text-slate-700">Revenue volatility. Weak follow-up. Lower margins. A sales engine that depends too much on you instead of a repeatable system.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-fade relative overflow-hidden bg-gradient-to-b from-rose-950/30 via-navy to-navy">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(244,63,94,0.08),transparent_35%)]"></div>
+      <div class="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase tracking-[0.25em] text-rose-300">Agitate</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl">
+            The price of staying stuck is bigger than the program you keep postponing.
+          </h2>
+          <p class="mt-6 text-lg leading-8 text-slate-200">
+            Every weak conversation costs more than one lost deal. It can mean missed quota, lost commission, shrinking margins, stressed cash flow, and another month watching competitors or peers outpace you with less effort because they built better systems. The real pain is not just where you are now. It is how much income, momentum, and confidence you keep leaving on the table.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div class="glass rounded-[1.75rem] p-6">
+            <div class="text-sm uppercase tracking-[0.2em] text-rose-200">Lost Revenue</div>
+            <p class="mt-3 text-2xl font-black text-white">Missed quotas turn into missed opportunities.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-6">
+            <div class="text-sm uppercase tracking-[0.2em] text-rose-200">Margin Pressure</div>
+            <p class="mt-3 text-2xl font-black text-white">Weak positioning forces discounting and erodes confidence.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-6">
+            <div class="text-sm uppercase tracking-[0.2em] text-rose-200">Emotional Cost</div>
+            <p class="mt-3 text-2xl font-black text-white">The stress follows you home when revenue feels unpredictable.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-6">
+            <div class="text-sm uppercase tracking-[0.2em] text-rose-200">Opportunity Cost</div>
+            <p class="mt-3 text-2xl font-black text-white">The longer you wait, the more compounding growth you miss.</p>
+          </div>
+        </div>
+
+        <div class="mt-10 rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-premium">
+          <p class="text-2xl font-black leading-tight text-white sm:text-3xl">
+            Working harder is not the answer when the strategy, confidence, and habits underneath the effort are still under-trained.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="section-fade bg-offwhite text-charcoal">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">Solution</p>
+            <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+              Sales Mastery Blueprint helps you build a version of yourself that produces better numbers repeatedly.
+            </h2>
+            <p class="mt-6 text-lg leading-8 text-slate-700">
+              This is not motivational fluff. It is practical, high-level training that helps you master modern selling, sharpen your thinking, control your pipeline, lead better conversations, handle objections with confidence, and install revenue-producing habits that compound.
+            </p>
+
+            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Master discovery, objection handling, and closing frameworks that work in the real world.</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Build stronger confidence through systems, not hype.</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Shorten B2B sales cycles and move complex deals forward faster.</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Handle B2C resistance without sounding pushy or desperate.</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Create predictable sales habits that improve consistency week after week.</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">Turn founder-led selling into a scalable, measurable revenue engine.</div>
+            </div>
+
+            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+              <a href="#offer" class="inline-flex items-center justify-center rounded-2xl bg-teal px-7 py-4 font-black text-navy shadow-glow transition hover:-translate-y-1">Get Immediate Access</a>
+              <a href="#contact" class="inline-flex items-center justify-center rounded-2xl border border-slate-300 bg-white px-7 py-4 font-bold text-slate-900 transition hover:bg-slate-50">Talk To Us About Fit</a>
+            </div>
+          </div>
+
+          <div class="glass rounded-[2rem] p-4 shadow-premium">
+            <div class="rounded-[1.5rem] bg-navy p-6 text-white">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm text-slate-400">How it works</p>
+                  <h3 class="text-2xl font-black">The Self-Investment ROI Engine</h3>
+                </div>
+                <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-slate-200">Built for action</span>
+              </div>
+
+              <div class="mt-8 space-y-5">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-4">
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-cyan-400 font-black text-navy">01</div>
+                    <div>
+                      <h4 class="text-lg font-black">Upgrade the way you sell</h4>
+                      <p class="mt-1 text-slate-300">Refine the conversations, frameworks, and positioning that directly impact revenue.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-4">
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-cyan-400 font-black text-navy">02</div>
+                    <div>
+                      <h4 class="text-lg font-black">Install stronger systems</h4>
+                      <p class="mt-1 text-slate-300">Build follow-up, pipeline, and conversion systems that reduce guesswork.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-4">
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-cyan-400 font-black text-navy">03</div>
+                    <div>
+                      <h4 class="text-lg font-black">Train belief and consistency</h4>
+                      <p class="mt-1 text-slate-300">Create confidence through repetition, review, and daily habits that stick.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-4">
+                    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-cyan-400 font-black text-navy">04</div>
+                    <div>
+                      <h4 class="text-lg font-black">Scale results with better data</h4>
+                      <p class="mt-1 text-slate-300">Track what matters, improve what matters, and let growth compound.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section-fade bg-navy">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase tracking-[0.25em] text-teal-200">Transformation / Results</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl">
+            Real growth is visible in the numbers.
+          </h2>
+          <p class="mt-6 text-lg leading-8 text-slate-200">
+            When skills, mindset, systems, and habits improve together, your output changes. Close rates rise. Deals move faster. Revenue becomes more predictable. Here is what that transformation looks like in practice.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div class="glass rounded-[1.75rem] p-7 text-center shadow-premium">
+            <div class="text-sm uppercase tracking-[0.2em] text-slate-300">B2B Deal Size</div>
+            <div class="mt-3 text-5xl font-black text-white"><span class="counter" data-target="62" data-suffix="%">0</span></div>
+            <p class="mt-3 text-slate-200">Average increase after stronger qualification, value positioning, and deal control.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-7 text-center shadow-premium">
+            <div class="text-sm uppercase tracking-[0.2em] text-slate-300">B2C Sales</div>
+            <div class="mt-3 text-5xl font-black text-white"><span class="counter" data-target="3" data-suffix="x">0</span></div>
+            <p class="mt-3 text-slate-200">More sales in 90 days through better urgency, handling, and follow-up.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-7 text-center shadow-premium">
+            <div class="text-sm uppercase tracking-[0.2em] text-slate-300">Revenue Growth</div>
+            <div class="mt-3 text-5xl font-black text-white"><span class="counter" data-target="2" data-suffix="x">0</span></div>
+            <p class="mt-3 text-slate-200">Business revenue doubled in 6 months through stronger sales systems.</p>
+          </div>
+          <div class="glass rounded-[1.75rem] p-7 text-center shadow-premium">
+            <div class="text-sm uppercase tracking-[0.2em] text-slate-300">Cycle Reduction</div>
+            <div class="mt-3 text-5xl font-black text-white"><span class="counter" data-target="40" data-suffix="%">0</span></div>
+            <p class="mt-3 text-slate-200">Faster sales cycles after controlling momentum and buyer movement.</p>
+          </div>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-[1fr_0.95fr]">
+          <div class="glass rounded-[2rem] p-6 shadow-premium">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm text-slate-400">Performance Visual</p>
+                <h3 class="text-2xl font-black text-white">Before vs. After Implementation</h3>
+              </div>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-slate-200">Revenue indicators</span>
+            </div>
+
+            <div class="mt-8 space-y-6">
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                  <span>Close Rate</span>
+                  <span>Before 21% / After 44%</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-slate-400" data-width="21%"></div></div>
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-gradient-to-r from-teal to-cyan-400" data-width="44%"></div></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                  <span>Qualified Pipeline</span>
+                  <span>Before 39 / After 68</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-slate-400" data-width="39%"></div></div>
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-gradient-to-r from-teal to-cyan-400" data-width="68%"></div></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm text-slate-300">
+                  <span>Deal Size</span>
+                  <span>Before $18k / After $29k</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-slate-400" data-width="36%"></div></div>
+                  <div class="h-4 rounded-full bg-white/10"><div class="bar-fill h-4 rounded-full bg-gradient-to-r from-teal to-cyan-400" data-width="62%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-[2rem] p-6 shadow-premium">
+            <p class="text-sm text-slate-400">What changes first</p>
+            <h3 class="text-2xl font-black text-white">The hidden shifts behind bigger numbers</h3>
+            <div class="mt-8 space-y-4">
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <div class="font-black text-white">Better qualification</div>
+                <p class="mt-2 text-slate-300">You stop chasing weak opportunities and spend more time on buyers who can actually move.</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <div class="font-black text-white">Stronger authority</div>
+                <p class="mt-2 text-slate-300">You handle objections calmly, defend value naturally, and create trust instead of pressure.</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <div class="font-black text-white">Cleaner sales systems</div>
+                <p class="mt-2 text-slate-300">Your pipeline, follow-up, and conversion process become measurable and repeatable.</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <div class="font-black text-white">Higher consistency</div>
+                <p class="mt-2 text-slate-300">Results stop depending on emotion and start depending on structure.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-fade bg-offwhite text-charcoal">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">Testimonials</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            Different roles. Different businesses. The same outcome: stronger sales performance.
+          </h2>
+        </div>
+
+        <div class="mt-12 overflow-hidden rounded-[2rem] bg-white shadow-premium">
+          <div class="testimonial-track flex" id="testimonialTrack">
+            <article class="min-w-full p-8 sm:p-10 lg:p-12">
+              <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                <div>
+                  <div class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">Enterprise AE</div>
+                  <blockquote class="mt-4 text-2xl font-black leading-tight text-slate-900 sm:text-3xl">
+                    “Within six months, our average B2B deal size increased by 62%. The biggest shift was how confidently I led value conversations instead of defending price.”
+                  </blockquote>
+                  <p class="mt-6 text-lg text-slate-700">Jordan M. · Enterprise Account Executive</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-slate-50 p-6">
+                  <div class="text-sm uppercase tracking-[0.2em] text-slate-500">Result Snapshot</div>
+                  <div class="mt-3 text-4xl font-black text-slate-900">+62% Deal Size</div>
+                  <p class="mt-3 text-slate-700">Sharper discovery, stronger authority, better control over complex stakeholders, and more confidence presenting value.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="min-w-full p-8 sm:p-10 lg:p-12">
+              <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                <div>
+                  <div class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">High-Ticket B2C Closer</div>
+                  <blockquote class="mt-4 text-2xl font-black leading-tight text-slate-900 sm:text-3xl">
+                    “I closed three times more sales in 90 days because I finally had a repeatable system for urgency, objection handling, and follow-up that actually felt natural.”
+                  </blockquote>
+                  <p class="mt-6 text-lg text-slate-700">Alicia R. · B2C Sales Closer</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-slate-50 p-6">
+                  <div class="text-sm uppercase tracking-[0.2em] text-slate-500">Result Snapshot</div>
+                  <div class="mt-3 text-4xl font-black text-slate-900">3x Sales in 90 Days</div>
+                  <p class="mt-3 text-slate-700">Less hesitation, cleaner handling, more trust with buyers, and a sales process that converted far more consistently.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="min-w-full p-8 sm:p-10 lg:p-12">
+              <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                <div>
+                  <div class="text-sm font-bold uppercase tracking-[0.25em] text-tealDark">Founder / Business Owner</div>
+                  <blockquote class="mt-4 text-2xl font-black leading-tight text-slate-900 sm:text-3xl">
+                    “We doubled revenue in six months. What changed was not just my script. It was the structure behind our pipeline, follow-up, and how we qualified real opportunities.”
+                  </blockquote>
+                  <p class="mt-6 text-lg text-slate-700">Marcus T. · Founder &amp; CEO</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-slate-50 p-6">
+                  <div class="text-sm uppercase tracking-[0.2em] text-slate-500">Result Snapshot</div>
+                  <div class="mt-3 text-4xl font-black text-slate-900">2x Revenue in 6 Months</div>
+                  <p class="mt-3 text-slate-700">From founder-dependent selling to a more repeatable revenue process with clearer forecasting and faster movement.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex items-center justify-between border-t border-slate-200 px-6 py-5">
+            <div class="flex gap-2" id="testimonialDots">
+              <button class="h-3 w-8 rounded-full bg-teal" aria-label="Go to testimonial 1"></button>
+              <button class="h-3 w-3 rounded-full bg-slate-300" aria-label="Go to testimonial 2"></button>
+              <button class="h-3 w-3 rounded-full bg-slate-300" aria-label="Go to testimonial 3"></button>
+            </div>
+            <div class="flex gap-3">
+              <button id="prevTestimonial" class="rounded-xl border border-slate-200 px-4 py-2 font-semibold text-slate-700 transition hover:bg-slate-50">Prev</button>
+              <button id="nextTestimonial" class="rounded-xl bg-slate-900 px-4 py-2 font-semibold text-white transition hover:bg-slate-800">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offer" class="section-fade bg-navy">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase tracking-[0.25em] text-teal-200">Offer</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl">
+            A premium program for serious people who want serious sales growth.
+          </h2>
+          <p class="mt-6 text-lg leading-8 text-slate-200">
+            Sales Mastery Blueprint combines practical training, strategic coaching, proven sales systems, and measurable implementation support so you can turn self-investment into real, compounding income growth.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+          <div class="glass rounded-[1.75rem] p-7 shadow-premium">
+            <h3 class="text-2xl font-black text-white">Core Program</h3>
+            <ul class="mt-6 space-y-4 text-slate-200">
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Modern sales psychology and buyer decision-making</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>B2B strategy for discovery, control, negotiation, and expansion</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>B2C frameworks for urgency, emotion, objection handling, and closing</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Founder-led sales systems for scalable revenue and predictability</span></li>
+            </ul>
+          </div>
+
+          <div class="glass rounded-[1.75rem] p-7 shadow-premium">
+            <h3 class="text-2xl font-black text-white">Bonuses</h3>
+            <ul class="mt-6 space-y-4 text-slate-200">
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>B2B deal acceleration playbooks and stakeholder map templates</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>B2C closing scripts, rebuttal stacks, and follow-up templates</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Revenue scorecard dashboard and KPI tracking sheets</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Consistency planner for habits, review, and daily execution</span></li>
+            </ul>
+          </div>
+
+          <div class="glass rounded-[1.75rem] p-7 shadow-premium">
+            <h3 class="text-2xl font-black text-white">Support + Guarantee</h3>
+            <ul class="mt-6 space-y-4 text-slate-200">
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Weekly coaching and implementation calls</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>Private mastermind access and community support</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>30-day action roadmap to create early momentum</span></li>
+              <li class="flex gap-3"><span class="mt-2 h-2.5 w-2.5 rounded-full bg-teal"></span><span>30-day satisfaction guarantee for low-friction entry</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
+          <div class="rounded-[2rem] border border-teal/20 bg-gradient-to-br from-teal/15 to-cyan-500/10 p-8 shadow-premium">
+            <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p class="text-sm font-bold uppercase tracking-[0.25em] text-teal-100">Value stack</p>
+                <h3 class="mt-2 text-3xl font-black text-white">Everything included inside Sales Mastery Blueprint</h3>
+              </div>
+              <div class="rounded-2xl bg-white p-5 text-center text-slate-900 shadow-soft">
+                <div class="text-sm font-semibold">Total Value</div>
+                <div class="text-4xl font-black">$4,985+</div>
+              </div>
+            </div>
+
+            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">Core training curriculum</div><div class="mt-1 text-slate-300">$1,497</div></div>
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">Weekly coaching support</div><div class="mt-1 text-slate-300">$1,200</div></div>
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">B2B + B2C playbook vault</div><div class="mt-1 text-slate-300">$997</div></div>
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">Founder sales system bundle</div><div class="mt-1 text-slate-300">$697</div></div>
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">KPI dashboard templates</div><div class="mt-1 text-slate-300">$297</div></div>
+              <div class="rounded-2xl border border-white/10 bg-navy/60 p-4 text-white"><div class="font-semibold">Mastermind community</div><div class="mt-1 text-slate-300">$297</div></div>
+            </div>
+          </div>
+
+          <div class="rounded-[2rem] bg-white p-8 text-charcoal shadow-premium">
+            <div class="inline-flex rounded-full bg-teal/10 px-4 py-2 text-sm font-bold text-tealDark">Low-friction enrollment</div>
+            <h3 class="mt-5 text-3xl font-black text-slate-900">Start today for just $997</h3>
+            <p class="mt-4 text-lg leading-8 text-slate-700">
+              Get immediate access to the program, bonuses, templates, and onboarding so you can start improving your sales conversations and revenue process right away.
+            </p>
+
+            <div class="mt-6 space-y-3">
+              <div class="flex items-center gap-3 rounded-2xl border border-slate-200 px-4 py-4">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-teal/10 text-tealDark">✓</span>
+                <span class="font-semibold text-slate-800">30-day money-back guarantee</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-2xl border border-slate-200 px-4 py-4">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-teal/10 text-tealDark">🔒</span>
+                <span class="font-semibold text-slate-800">Secure enrollment and protected checkout</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-2xl border border-slate-200 px-4 py-4">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-teal/10 text-tealDark">⚡</span>
+                <span class="font-semibold text-slate-800">Instant access to all core training materials</span>
+              </div>
+            </div>
+
+            <a href="#contact" class="shine-btn mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-teal px-6 py-4 text-lg font-black text-navy shadow-glow transition hover:-translate-y-1">Enroll Now &amp; Start Closing More</a>
+            <p class="mt-4 text-center text-sm text-slate-500">Serious growth starts with one serious decision.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-fade bg-offwhite text-charcoal">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <div class="rounded-[2rem] bg-gradient-to-br from-slate-900 to-navy p-8 text-white shadow-premium sm:p-12">
+          <div class="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-start">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-[0.25em] text-teal-200">Final CTA / Response</p>
+              <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">
+                Stop hoping your numbers improve. Build the version of you that makes growth inevitable.
+              </h2>
+              <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-200">
+                The highest-ROI move is not another tactic you half-implement. It is becoming the kind of closer, leader, or founder who can create trust faster, control the process better, and convert opportunity into revenue more consistently.
+              </p>
+
+              <div class="mt-8 grid gap-4 sm:grid-cols-3">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5 text-center">
+                  <div class="text-2xl font-black">Secure</div>
+                  <div class="mt-1 text-sm text-slate-300">Trusted checkout</div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5 text-center">
+                  <div class="text-2xl font-black">Fast</div>
+                  <div class="mt-1 text-sm text-slate-300">Instant access</div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-5 text-center">
+                  <div class="text-2xl font-black">Protected</div>
+                  <div class="mt-1 text-sm text-slate-300">30-day guarantee</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-[1.75rem] bg-white p-6 text-charcoal shadow-soft sm:p-8">
+              <div class="mb-6">
+                <h3 class="text-2xl font-black text-slate-900">Request Program Details</h3>
+                <p class="mt-2 text-slate-600">Tell us where you are, what you sell, and where you want to grow next.</p>
+              </div>
+
+              <form id="leadForm" class="space-y-4">
+                <div>
+                  <label for="name" class="mb-2 block text-sm font-semibold text-slate-700">Name</label>
+                  <input id="name" name="name" type="text" required class="w-full rounded-2xl border border-slate-300 px-4 py-4 outline-none transition focus:border-teal focus:ring-4 focus:ring-teal/10" placeholder="Your name" />
+                </div>
+                <div>
+                  <label for="email" class="mb-2 block text-sm font-semibold text-slate-700">Email</label>
+                  <input id="email" name="email" type="email" required class="w-full rounded-2xl border border-slate-300 px-4 py-4 outline-none transition focus:border-teal focus:ring-4 focus:ring-teal/10" placeholder="you@example.com" />
+                </div>
+                <div>
+                  <label for="message" class="mb-2 block text-sm font-semibold text-slate-700">What best describes your goal?</label>
+                  <textarea id="message" name="message" rows="5" required class="w-full rounded-2xl border border-slate-300 px-4 py-4 outline-none transition focus:border-teal focus:ring-4 focus:ring-teal/10" placeholder="I want to increase my close rate, shorten my sales cycle, improve objection handling, and build more consistent revenue..."></textarea>
+                </div>
+                <button type="submit" class="shine-btn inline-flex w-full items-center justify-center rounded-2xl bg-teal px-6 py-4 text-lg font-black text-navy shadow-glow transition hover:-translate-y-1">Join The Program</button>
+                <p id="formMessage" class="hidden rounded-2xl bg-emerald-50 px-4 py-4 text-sm font-semibold text-emerald-700"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-navy">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <div class="text-lg font-black text-white">Sales Mastery Blueprint</div>
+          <p class="mt-2 max-w-xl text-slate-400">For ambitious B2B sales professionals, B2C closers, and business owners ready to make self-investment their most profitable growth strategy.</p>
+        </div>
+        <div class="flex flex-wrap gap-4 text-sm text-slate-300">
+          <a href="#problem" class="hover:text-white">Problem</a>
+          <a href="#solution" class="hover:text-white">Solution</a>
+          <a href="#results" class="hover:text-white">Results</a>
+          <a href="#offer" class="hover:text-white">Offer</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </div>
+      </div>
+      <div class="mt-8 border-t border-white/10 pt-6 text-sm text-slate-500">© 2026 Sales Mastery Blueprint. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        const target = document.querySelector(targetId);
+        if (!target) return;
+        e.preventDefault();
+        const offset = 88;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      });
+    });
+
+    const fadeEls = document.querySelectorAll('.section-fade');
+    const counterEls = document.querySelectorAll('.counter');
+    const barEls = document.querySelectorAll('.bar-fill');
+    let countersAnimated = false;
+    let barsAnimated = false;
+
+    const animateCounters = () => {
+      if (countersAnimated) return;
+      countersAnimated = true;
+
+      counterEls.forEach(counter => {
+        const target = Number(counter.dataset.target || 0);
+        const suffix = counter.dataset.suffix || '';
+        const duration = 1600;
+        const start = 0;
+        const startTime = performance.now();
+
+        const update = (now) => {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const ease = 1 - Math.pow(1 - progress, 3);
+          const current = start + (target - start) * ease;
+          counter.textContent = (target <= 5 ? current.toFixed(progress === 1 ? 0 : 1) : Math.round(current)) + suffix;
+          if (progress < 1) requestAnimationFrame(update);
+          else counter.textContent = target + suffix;
+        };
+
+        requestAnimationFrame(update);
+      });
+    };
+
+    const animateBars = () => {
+      if (barsAnimated) return;
+      barsAnimated = true;
+      barEls.forEach(bar => {
+        const width = bar.dataset.width || '0%';
+        requestAnimationFrame(() => {
+          bar.style.width = width;
+        });
+      });
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+
+      const resultsSection = document.getElementById('results');
+      if (resultsSection) {
+        const rect = resultsSection.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.85) {
+          animateCounters();
+          animateBars();
+        }
+      }
+
+      const heroBars = document.querySelectorAll('.hero-overlay ~ div .bar-fill, .bar-fill');
+      if (heroBars.length && window.scrollY < window.innerHeight * 0.75) {
+        animateBars();
+      }
+    }, { threshold: 0.14 });
+
+    fadeEls.forEach(el => observer.observe(el));
+
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        animateBars();
+      }, 300);
+    });
+
+    const testimonialTrack = document.getElementById('testimonialTrack');
+    const dots = Array.from(document.querySelectorAll('#testimonialDots button'));
+    const nextBtn = document.getElementById('nextTestimonial');
+    const prevBtn = document.getElementById('prevTestimonial');
+    let testimonialIndex = 0;
+    const totalTestimonials = 3;
+    let testimonialInterval;
+
+    function renderTestimonial() {
+      testimonialTrack.style.transform = `translateX(-${testimonialIndex * 100}%)`;
+      dots.forEach((dot, index) => {
+        dot.className = index === testimonialIndex
+          ? 'h-3 w-8 rounded-full bg-teal'
+          : 'h-3 w-3 rounded-full bg-slate-300';
+      });
+    }
+
+    function goToTestimonial(index) {
+      testimonialIndex = (index + totalTestimonials) % totalTestimonials;
+      renderTestimonial();
+    }
+
+    function startTestimonialAuto() {
+      testimonialInterval = setInterval(() => goToTestimonial(testimonialIndex + 1), 5000);
+    }
+
+    function resetTestimonialAuto() {
+      clearInterval(testimonialInterval);
+      startTestimonialAuto();
+    }
+
+    nextBtn.addEventListener('click', () => {
+      goToTestimonial(testimonialIndex + 1);
+      resetTestimonialAuto();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      goToTestimonial(testimonialIndex - 1);
+      resetTestimonialAuto();
+    });
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        goToTestimonial(index);
+        resetTestimonialAuto();
+      });
+    });
+
+    renderTestimonial();
+    startTestimonialAuto();
+
+    const form = document.getElementById('leadForm');
+    const formMessage = document.getElementById('formMessage');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const name = formData.get('name');
+      const email = formData.get('email');
+      const message = formData.get('message');
+
+      console.log('Lead submitted:', { name, email, message });
+
+      formMessage.textContent = `Thanks, ${name}. Your request has been received. We'll be in touch shortly with the next steps for Sales Mastery Blueprint.`;
+      formMessage.classList.remove('hidden');
+      form.reset();
+
+      setTimeout(() => {
+        formMessage.classList.add('hidden');
+      }, 7000);
+    });
+  </script>
+</body>
+</html>
